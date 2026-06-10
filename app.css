@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #14213d, #0f172a 55%, #111827);
+  color: #111827;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.container {
+  width: min(100%, 520px);
+  background: #ffffff;
+  padding: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+h1 {
+  color: #14213d;
+  font-size: 32px;
+  text-align: center;
+}
+
+h2 {
+  margin-top: 28px;
+  color: #334155;
+  font-size: 20px;
+}
+
+input {
+  width: 120px;
+  padding: 12px 14px;
+  margin-top: 28px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button {
+  padding: 12px 16px;
+  margin-left: 10px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.password-box {
+  margin-top: 20px;
+  padding: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+}
+
+.password-box p {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  margin: 12px 0;
+  padding: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+li button {
+  flex-shrink: 0;
+  background: #dc2626;
+}
+
+li button:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 520px) {
+  .container {
+    padding: 24px;
+  }
+
+  input,
+  button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  button {
+    margin: 12px 0 0;
+  }
+
+  .password-box,
+  li {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
